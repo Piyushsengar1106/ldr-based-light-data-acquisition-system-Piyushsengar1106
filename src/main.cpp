@@ -16,6 +16,7 @@ constexpr int LDR_PIN = A0;
 
  // TODO 2:
  // Create variable to store sensor reading
+int ldrValue = 0;
 
 void setup() {
 
