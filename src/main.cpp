@@ -1,9 +1,9 @@
 #include <Arduino.h>
 /**
- * @file main.ino
+ * @file main.cpp
  * @brief Embedded Light Intensity Monitoring using LDR
- * @author YOUR_NAME
- * @date YYYY-MM-DD
+ * @author Piyush_Sengar
+ * @date 2026-02-19
  *
  * @details
  * Reads analog brightness data from LDR sensor
