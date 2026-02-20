@@ -44,10 +44,20 @@ void loop() {
 
     // TODO 7:
     // Apply threshold logic (Bright / Dark detection)
-
     // TODO 8:
     // Print brightness status
+    if (ldrValue > 500)
+    {
+        Serial.println("Status: Bright Environment!");
+    }
+    else
+    {
+        Serial.println("Status: Dark Environment!");
+    }
+
+
 
     // TODO 9:
     // Add delay (500ms or 1 second)
+    delay(500);
 }
